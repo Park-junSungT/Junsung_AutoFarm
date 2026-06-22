@@ -1,2 +1,1 @@
-# Junsung_AutoFarm
-AutoFarm
+# AutoFarm
